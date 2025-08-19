@@ -5,9 +5,33 @@ import java.util.Scanner;
 //servi de molde
 public class Conta { //conta conta2 contauzzcamvbau
     private int numero;
-    String titular;
-    double saldo;
+    private String titular;
+    private double saldo;
+    //Getter - pegar o conteúdo da variável
+    public int getNumero(){
+        return numero;
+    }
+    //Setter - setar o conteúdo(declarar)
+    public void setNumero(int numero) {
+        this.numero = numero;
+    }
+    //outros metodos
 
+    public String getTitular() {
+        return titular;
+    }
+
+    public void setTitular(String titular) {
+        this.titular = titular;
+    }
+
+    public double getSaldo() {
+        return saldo;
+    }
+
+    public void setSaldo(double saldo) {
+        this.saldo = saldo;
+    }
 
     //funções da conta
     public void imprimirDados(){//conta.imprimirDados();
